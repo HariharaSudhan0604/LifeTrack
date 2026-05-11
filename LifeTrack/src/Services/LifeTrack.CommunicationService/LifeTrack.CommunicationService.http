@@ -1,0 +1,6 @@
+@LifeTrack.CommunicationService_HostAddress = http://localhost:5169
+
+GET {{LifeTrack.CommunicationService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

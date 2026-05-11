@@ -1,0 +1,7 @@
+dotnet new gitignore
+git init
+git add .
+git commit -m "Phase 1: solution scaffold with 4 services, gateway, and shared library"
+
+git add .
+git commit -m "Phase 2 complete: dual DB setup + EF Core + Ocelot packages + connection strings"
